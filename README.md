@@ -41,7 +41,7 @@ The purpose of this program is to help the user setup the FBI Client by doing al
 - **Time Sync**: waits until the service is RUNNING, retries with `/rediscover`, and only changes the NTP peer after approval with a registry backup + undo marker
 - **Security Mitigations**: `Locked` markers are written after the BCD change, bcdedit uses `{current}` and captures the error text (blocked = WARN instead of FAIL), DISM pending states are handled, and an unreadable feature state is reported as `unverified`
 
-- **Console stays maximized**: the restore/minimize/resize buttons are removed and a watchdog re-maximizes the window if it is restored - support screenshots always show the complete check list
+- **Console stays maximized**: the restore/minimize/resize buttons are removed and a watchdog re-maximizes the window if it is restored - this also works when the tool is hosted by Windows Terminal, so support screenshots always show the complete check list
 **Note:** the shop promo popup stays removed - no `shop.uchiha.us` or `cheatloverz.store` purchase links are shown.
 
 ### v1.2.1
